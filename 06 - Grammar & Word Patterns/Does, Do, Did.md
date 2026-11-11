@@ -1,11 +1,14 @@
 
-|Subject|Auxiliary Verb (Questions / Negatives)|Main Verb (_to do_)|
-|---|---|---|
-|**I**|do|do|
-|**You**|do|do|
-|**He / She / It**|**does**|**does**|
-|**We**|do|do|
-|**They**|do|do|
+
+## Does and Do
+
+| Subject           | Auxiliary Verb (Questions / Negatives) | Main Verb (_to do_) |
+| ----------------- | -------------------------------------- | ------------------- |
+| **I**             | do                                     | do                  |
+| **You**           | do                                     | do                  |
+| **He / She / It** | **does**                               | **does**            |
+| **We**            | do                                     | do                  |
+| **They**          | do                                     | do                  |
 
 
 Como Verbo Auxiliar (Perguntas e Negações)
@@ -41,4 +44,54 @@ Aqui, o "do/does" é a ação principal da frase.
 - _What **do** you **do**?_ (O que você faz? - _Primeiro "do" é auxiliar, o segundo é o verbo fazer._)
 - _She **doesn't do** anything._ (Ela não faz nada. - _"Doesn't" é auxiliar, "do" é o verbo fazer._)
 
-Gostaria de fazer um **pequeno quiz** para testar o que aprendeu, ou prefere ver exemplos no **passado (_did_)**?
+
+## Did
+No passado (_Simple Past_), a regra fica muito mais simples porque **did** é usado para **todos os sujeitos**, sem exceção.
+
+Não importa se é _he_, _she_ ou _it_. A palavra nunca muda.
+
+|Sujeito|Verbo Auxiliar (Perguntas / Negações)|Verbo Principal (_to do_ no passado)|
+|---|---|---|
+|**I**|did|did|
+|**You**|did|did|
+|**He / She / It**|**did**|**did**|
+|**We**|did|did|
+|**They**|did|did|
+
+---
+
+Como Usar o **Did** na Prática
+
+1. Como Verbo Auxiliar (Perguntas e Negações)
+
+- **Perguntas:** Coloque o **Did** no início da frase. O verbo principal volta para a forma normal (sem ir para o passado).
+    - _**Did** you travel last year?_ (Você viajou ano passado?)
+    - _**Did** she call you?_ (Ela te ligou?)
+- **Negações:** Use **didn't** (_did not_) antes do verbo principal. O verbo principal também fica na forma normal.
+    - _I **didn't** see the movie._ (Eu não vi o filme.)
+    - _He **didn't** go to work yesterday._ (Ele não foi trabalhar ontem.)
+
+2. Como Verbo Principal (Significando "Fez" / "Fiz")
+
+Em frases afirmativas no passado, **did** significa a própria ação de fazer.
+
+- _I **did** my homework yesterday._ (Eu fiz minha lição de casa ontem.)
+- _She **did** a great job._ (Ela fez um ótimo trabalho.)
+- _They **did** everything right._ (Eles fizeram tudo certo.)
+
+---
+
+💡 Dica de Ouro: Juntando os Dois no Passado
+
+Assim como no presente, você pode usar o auxiliar e o verbo principal na mesma frase. Como o **did** já indica passado, o segundo verbo fica como **do**.
+
+- _What **did** you **do**?_ (O que você fez?)
+- _He **didn't do** anything._ (Ele não fez nada.)
+
+Quer testar seus conhecimentos com um **quiz rápido** misturando _do_, _does_ e _did_?
+
+
+
+
+
+
