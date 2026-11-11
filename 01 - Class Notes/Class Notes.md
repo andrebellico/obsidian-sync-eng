@@ -1,4 +1,4 @@
-# Class Notes
+# Class Note
 
 Use this note as an index and add a dated heading after each lesson.
 
