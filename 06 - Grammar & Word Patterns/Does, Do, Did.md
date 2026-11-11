@@ -1,5 +1,8 @@
 
 
+
+is are am 
+
 ## Does and Do
 
 | Subject           | Auxiliary Verb (Questions / Negatives) | Main Verb (_to do_) |
