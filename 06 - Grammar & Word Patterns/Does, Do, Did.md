@@ -88,7 +88,6 @@ Assim como no presente, você pode usar o auxiliar e o verbo principal na mesma 
 - _What **did** you **do**?_ (O que você fez?)
 - _He **didn't do** anything._ (Ele não fez nada.)
 
-Quer testar seus conhecimentos com um **quiz rápido** misturando _do_, _does_ e _did_?
 
 
 
