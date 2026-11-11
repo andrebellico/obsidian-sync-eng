@@ -20,16 +20,25 @@ Lembre-se: neste caso, o "do/does" não tem tradução, ele apenas ajuda a forma
 • They: Do they study together? (Eles estudam juntos?) / They don't want to go. (Eles não querem ir.)
 
 
+
 Como Verbo Principal (Significando "Fazer")
 
-_Aqui, o "do/does" é a ação principal da frase._
+Aqui, o "do/does" é a ação principal da frase.
+• I: I do my homework every night. (Eu faço minha lição de casa toda noite.)
+• You: You do a great job! (Você faz um ótimo trabalho!)
+• He: He does the dishes after dinner. (Ele lava [faz] a louça depois do jantar.)
+• She: She does yoga in the morning. (Ela faz ioga de manhã.)
+• It: The machine does all the work. (A máquina faz todo o trabalho.)
+• We: We do our best. (Nós fazemos o nosso melhor.)
+• They: They do exercises at the gym. (Eles fazem exercícios na academia.)
 
-- **I:** I **do** my homework every night. _(Eu faço minha lição de casa toda noite.)_
-- **You:** You **do** a great job! _(Você faz um ótimo trabalho!)_
-- **He:** He **does** the dishes after dinner. _(Ele lava [faz] a louça depois do jantar.)_
-- **She:** She **does** yoga in the morning. _(Ela faz ioga de manhã.)_
-- **It:** The machine **does** all the work. _(A máquina faz todo o trabalho.)_
-- **We:** We **do** our best. _(Nós fazemos o nosso melhor.)_
-- **They:** They **do** exercises at the gym. _(Eles fazem exercícios na academia.)_
 
----
+
+💡 Dica Extra: Juntando os dois!
+
+É muito comum usar os dois na mesma frase (um como auxiliar e o outro como principal):
+
+- _What **do** you **do**?_ (O que você faz? - _Primeiro "do" é auxiliar, o segundo é o verbo fazer._)
+- _She **doesn't do** anything._ (Ela não faz nada. - _"Doesn't" é auxiliar, "do" é o verbo fazer._)
+
+Gostaria de fazer um **pequeno quiz** para testar o que aprendeu, ou prefere ver exemplos no **passado (_did_)**?
