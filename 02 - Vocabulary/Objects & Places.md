@@ -1,4 +1,4 @@
-# Objects & Places
+
 
 | English | Português | Example |
 |---|---|---|
