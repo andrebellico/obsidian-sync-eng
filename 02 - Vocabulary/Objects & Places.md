@@ -1,5 +1,4 @@
 
-
 | English | Português | Example |
 |---|---|---|
 | **dustpan** | pá de lixo | Can you pass me the dustpan? |
