@@ -6,10 +6,9 @@
 | currently            | atualmente/no momento                                     | —                               |
 | eventually           | finalmente/no fim                                         | eventualmente                   |
 | pretend              | fingir                                                    | pretender                       |
-| parents              | pais                                                      | parentes                        |
+| ==🟢parents==        | ==🟢pais==                                                | ==🟢parentes==                  |
 | relatives            | parentes                                                  | —                               |
 | costume              | fantasia/roupa de personagem                              | costume/hábito                  |
-| habit                | hábito                                                    | —                               |
 | college              | varia conforme o país: faculdade ou instituição de ensino | não equivale sempre a “colégio” |
 | sensible             | sensato                                                   | sensível                        |
 | sensitive            | sensível                                                  | —                               |
