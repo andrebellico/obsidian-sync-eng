@@ -1,25 +1,29 @@
 ---
 
-title: "English Vocabulary — Cooking, Actions & Kitchen Objects"  
-tags:
+title: "Cooking Vocabulary — Complete English Lesson"  
+aliases:
 
+- Cooking Actions
+    
+- Kitchen Vocabulary  
+    tags:
+    
 - english
     
 - vocabulary
     
 - cooking
     
+- kitchen
+    
 - speaking
     
 - B1
     
-- B2
-    
-- spaced-repetition  
+- B2  
     level: B1-B2  
-    topic: Cooking and Kitchen Vocabulary  
     created: 2026-12-16  
-    review_schedule:
+    review:
     
 - Day 1
     
@@ -41,651 +45,642 @@ tags:
 > [!abstract] Learning objectives  
 > By the end of this lesson, you should be able to:
 > 
-> - Describe how to prepare a meal in English.
+> - Describe cooking processes and food preparation.
 >     
-> - Identify the main kitchen utensils and appliances.
+> - Identify kitchen utensils, appliances and equipment.
 >     
-> - Explain cooking techniques and processes.
+> - Understand and use cooking verbs naturally.
 >     
-> - Understand common cooking instructions in recipes.
+> - Explain how to prepare a meal in English.
 >     
-> - Talk naturally about food preparation.
+> - Understand the difference between similar cooking verbs.
 >     
-> - Use cooking-related phrasal verbs and collocations.
+> - Use gerunds (-ing forms) to describe cooking activities.
+>     
+> - Give instructions and explain recipes confidently.
 >     
 
-# 1. Core concepts — Cooking actions
+# 1. Cooking verbs — Essential vocabulary
 
-## 1.1 B1 — Essential cooking verbs
+## 1.1 Basic cooking actions (B1)
 
-These are the verbs you need to understand everyday recipes and conversations.
-
-|Verb|Meaning|Natural example|
+|Verb|Portuguese|Natural example|
 |---|---|---|
 |Cook|Cozinhar|I'm cooking dinner.|
-|Fry|Fritar|I'm frying an egg.|
-|Boil|Ferver / cozinhar em água fervente|Boil the potatoes for 15 minutes.|
-|Bake|Assar no forno|I'm baking a cake.|
-|Roast|Assar (especialmente carnes e vegetais)|We're roasting a chicken.|
-|Grill|Grelhar|I grilled some vegetables.|
-|Steam|Cozinhar no vapor|Steam the broccoli.|
-|Chop|Picar|Chop the onion.|
+|Pick|Colher / pegar|Pick some fresh herbs.|
+|Choose|Escolher|Choose your favourite ingredients.|
+|Cut|Cortar|Cut the chicken into pieces.|
+|Chop|Picar|Chop the onions.|
 |Slice|Cortar em fatias|Slice the tomatoes.|
-|Cut|Cortar|Cut the meat into pieces.|
 |Peel|Descascar|Peel the potatoes.|
-|Mix|Misturar|Mix the ingredients together.|
-|Stir|Mexer / misturar com colher|Stir the sauce slowly.|
+|Wash|Lavar|Wash the vegetables.|
+|Pour|Despejar|Pour the milk into the bowl.|
 |Add|Adicionar|Add some salt.|
-|Pour|Despejar / colocar líquido|Pour the milk into the bowl.|
-|Heat|Aquecer|Heat the oil in a pan.|
-|Season|Temperar|Season the chicken with salt and pepper.|
-|Serve|Servir|Serve the food while it's hot.|
+|Mix|Misturar|Mix the ingredients together.|
+|Stir|Mexer|Stir the sauce slowly.|
+|Taste|Provar|Taste the soup.|
+|Smell|Cheirar|Smell the fresh bread.|
+|Bite|Morder|Take a bite of the sandwich.|
+|Put|Colocar|Put the vegetables in the oven.|
+|Fry|Fritar|Fry an egg.|
+|Boil|Ferver / cozinhar em água|Boil the potatoes.|
+|Bake|Assar no forno|Bake a cake.|
+|Grill|Grelhar|Grill some chicken.|
+|Toast|Tostar|Toast some bread.|
+|Melt|Derreter|Melt the butter.|
 
-> [!tip] Important distinction  
-> **Cook** is the general word. Fry, boil, bake, roast and grill describe specific cooking methods.
-> 
-> - I'm cooking chicken. (General)
->     
-> - I'm frying chicken. (Specific method)
->     
-> - I'm roasting chicken in the oven. (Specific method)
->     
+## 1.2 Food preparation techniques (B1+)
 
-## 1.2 Cooking techniques — Understand the differences
-
-|Technique|Explanation|Example|
+|Verb|Portuguese|Natural example|
 |---|---|---|
-|Fry|Cook in hot oil or fat|Fry an egg.|
-|Deep-fry|Submerge in hot oil|Deep-fry some chips.|
-|Pan-fry|Fry in a small amount of oil|Pan-fry a steak.|
-|Boil|Cook in boiling water|Boil some pasta.|
-|Simmer|Cook gently below boiling point|Let the soup simmer.|
-|Sauté|Cook quickly in a little oil|Sauté the garlic.|
-|Roast|Cook using dry heat, usually in an oven|Roast some potatoes.|
-|Bake|Cook in an oven|Bake a pizza.|
-|Grill|Cook using direct heat|Grill some chicken.|
-|Steam|Cook using hot steam|Steam some vegetables.|
-|Toast|Make something brown and crisp with heat|Toast a slice of bread.|
+|Crush|Esmagar|Crush the garlic.|
+|Grate|Ralar|Grate some cheese.|
+|Crack|Quebrar (ovos)|Crack two eggs into a bowl.|
+|Spread|Espalhar|Spread butter on the bread.|
+|Crumble|Esfarelar|Crumble the cheese over the salad.|
+|Sprinkle|Polvilhar / salpicar|Sprinkle some salt over the food.|
+|Mash|Amassar|Mash the potatoes.|
+|Whisk|Bater com um batedor|Whisk the eggs.|
+|Beat|Bater|Beat the eggs until smooth.|
+|Preheat|Pré-aquecer|Preheat the oven to 180°C.|
+|Sharpen|Afiar|Sharpen the kitchen knife.|
+|Weigh|Pesar|Weigh the flour.|
+|Roll out|Abrir / esticar massa|Roll out the dough.|
+|Pick up|Pegar|Pick up the spoon.|
+|Squeeze|Espremer|Squeeze half a lemon.|
+|Drain|Escorrer|Drain the pasta.|
+|Knead|Sovar|Knead the dough.|
+|Flip|Virar|Flip the pancake.|
+|Dip|Mergulhar|Dip the bread into the sauce.|
+|Shred|Desfiar / cortar em tiras|Shred the chicken.|
+|Whip|Bater até ficar aerado|Whip the cream.|
+|Blend|Bater no liquidificador|Blend the ingredients.|
+|Fold|Incorporar delicadamente|Fold the flour into the mixture.|
+|Simmer|Cozinhar em fogo baixo|Let the sauce simmer.|
+|Season|Temperar|Season the meat with salt and pepper.|
 
-> [!example] Compare these expressions
-> 
-> - Boil the water. = Faça a água ferver.
->     
-> - Simmer the sauce. = Deixe o molho cozinhar suavemente.
->     
-> - Fry the potatoes. = Frite as batatas.
->     
-> - Roast the potatoes. = Asse as batatas.
->     
+## 1.3 An important word: BEAR
 
-**British vs American English**
-
-|British English|American English|
-|---|---|
-|Grill|Broil (oven top heat)|
-|Aubergine|Eggplant|
-|Courgette|Zucchini|
-|Coriander|Cilantro (fresh leaves)|
-|Chips|French fries|
-|Crisps|Chips|
-|Cooker|Stove|
-|Hob|Stovetop|
-
-# 2. B1+ — Preparing ingredients
-
-These verbs make your descriptions much more precise.
+Bear is not a cooking technique. It is a verb used to express tolerance.
 
 |Expression|Meaning|Example|
 |---|---|---|
-|Mince|Picar muito finamente|Mince the garlic.|
-|Dice|Cortar em cubinhos|Dice the carrots.|
-|Grate|Ralar|Grate some cheese.|
-|Crush|Amassar / esmagar|Crush the garlic.|
-|Mash|Amassar até virar purê|Mash the potatoes.|
-|Whisk|Bater rapidamente com um batedor|Whisk the eggs.|
-|Beat|Bater|Beat two eggs in a bowl.|
-|Knead|Sovar|Knead the dough.|
-|Drain|Escorrer|Drain the pasta.|
-|Rinse|Enxaguar|Rinse the vegetables.|
-|Marinate|Deixar marinando|Marinate the chicken overnight.|
-|Season|Temperar|Season the meat generously.|
-|Sprinkle|Polvilhar / salpicar|Sprinkle some cheese on top.|
-|Drizzle|Regar com um fio de líquido|Drizzle olive oil over the salad.|
-|Spread|Espalhar|Spread butter on the bread.|
-|Dip|Mergulhar / passar em um molho|Dip the bread into the sauce.|
+|Can't bear|Não suportar|I can't bear the smell of burnt food.|
+|Bear the smell|Suportar o cheiro|I can't bear the smell of raw fish.|
+|Bear the heat|Suportar o calor|I can't bear the heat in this kitchen.|
 
-## Important distinctions
+Other natural alternatives:
 
-### Chop vs Slice vs Dice vs Mince
-
-- Chop: cut into small or irregular pieces.
+- I can't stand the smell.
     
-- Slice: cut into thin, flat pieces.
+- I can't put up with the noise.
     
-- Dice: cut into small cubes.
-    
-- Mince: cut into extremely small pieces.
+- I can't stand overcooked vegetables.
     
 
-### Mix vs Stir vs Whisk vs Beat
+# 2. Important differences between similar verbs
 
-- Mix: combine ingredients.
-    
-- Stir: move a spoon around to combine something.
-    
-- Whisk: beat ingredients using a whisk.
-    
-- Beat: mix vigorously, often incorporating air.
-    
+These distinctions are essential for speaking naturally.
 
-> [!example] Imagine you're preparing an omelette
-> 
-> 1. Crack two eggs into a bowl.
->     
-> 2. Add some salt and pepper.
->     
-> 3. Whisk the eggs.
->     
-> 4. Heat some butter in a frying pan.
->     
-> 5. Pour the mixture into the pan.
->     
-> 6. Cook until the eggs are set.
->     
-> 7. Fold the omelette in half.
->     
-> 8. Serve immediately.
->     
+## Chop vs Cut vs Slice vs Dice
 
-# 3. Kitchen objects — Principal vocabulary
-
-## 3.1 Cooking utensils
-
-|Object|Portuguese|Common collocation|
+|Verb|Meaning|Example|
 |---|---|---|
-|Knife|Faca|Sharp knife|
-|Cutting board|Tábua de cortar|Wooden cutting board|
-|Spoon|Colher|Wooden spoon|
-|Fork|Garfo|Dinner fork|
-|Spatula|Espátula|Flip an egg with a spatula|
-|Whisk|Batedor de arame|Whisk the eggs|
-|Ladle|Concha|Serve soup with a ladle|
-|Tongs|Pegador / pinça|Use tongs to turn the meat|
-|Peeler|Descascador|Vegetable peeler|
-|Grater|Ralador|Cheese grater|
-|Strainer|Peneira / coador|Strain the pasta|
-|Colander|Escorredor|Drain pasta in a colander|
-|Can opener|Abridor de latas|Open a can|
-|Corkscrew|Saca-rolhas|Open a bottle|
-|Rolling pin|Rolo de massa|Roll out the dough|
+|Cut|Cortar (general)|Cut the meat.|
+|Chop|Picar em pedaços|Chop the onion.|
+|Slice|Cortar em fatias|Slice the tomato.|
+|Dice|Cortar em cubinhos|Dice the carrots.|
+|Mince|Picar muito finamente|Mince the garlic.|
+
+> [!example] Imagine you're preparing a salad
+> 
+> - Cut the lettuce into pieces.
+>     
+> - Slice the cucumber.
+>     
+> - Dice the tomatoes.
+>     
+> - Mince the garlic.
+>     
+
+## Mix vs Stir vs Beat vs Whisk
+
+|Verb|Difference|Example|
+|---|---|---|
+|Mix|Combinar ingredientes|Mix the flour and sugar.|
+|Stir|Mexer com uma colher|Stir the soup.|
+|Beat|Bater vigorosamente|Beat the eggs.|
+|Whisk|Bater com um batedor|Whisk the cream.|
+
+## Crush vs Mash vs Crumble vs Grate
+
+|Verb|Difference|Example|
+|---|---|---|
+|Crush|Esmagar|Crush the garlic.|
+|Mash|Amassar até formar uma pasta|Mash the potatoes.|
+|Crumble|Esfarelar em pequenos pedaços|Crumble the cheese.|
+|Grate|Ralar|Grate the carrots.|
+
+## Boil vs Simmer vs Melt
+
+|Verb|Meaning|Example|
+|---|---|---|
+|Boil|Ferver|Boil the water.|
+|Simmer|Cozinhar suavemente|Let the soup simmer.|
+|Melt|Derreter|Melt the butter.|
+
+## Taste vs Smell vs Bite
+
+|Verb|Meaning|Example|
+|---|---|---|
+|Taste|Provar / ter determinado sabor|Taste the sauce.|
+|Smell|Cheirar|Smell the coffee.|
+|Bite|Morder|Take a bite of the pizza.|
+
+> [!tip] Useful expressions
+> 
+> - It smells delicious!
+>     
+> - It tastes amazing!
+>     
+> - Take a bite!
+>     
+> - Let me taste it.
+>     
+> - The food smells burnt.
+>     
+> - This tastes a little salty.
+>     
+
+# 3. Kitchen objects — Utensils and equipment
+
+## 3.1 Kitchen utensils
+
+|Object|Portuguese|Example|
+|---|---|---|
+|Knife|Faca|Use a sharp knife.|
+|Cutting board|Tábua de cortar|Chop the vegetables on the cutting board.|
+|Spoon|Colher|Stir with a spoon.|
+|Wooden spoon|Colher de pau|Use a wooden spoon.|
+|Fork|Garfo|Beat the eggs with a fork.|
+|Spatula|Espátula|Flip the egg with a spatula.|
+|Whisk|Batedor de arame|Whisk the eggs.|
+|Ladle|Concha|Serve the soup with a ladle.|
+|Tongs|Pegador / pinça|Turn the meat using tongs.|
+|Peeler|Descascador|Peel the potatoes with a peeler.|
+|Grater|Ralador|Use a grater for the cheese.|
+|Strainer|Coador / peneira|Strain the liquid.|
+|Colander|Escorredor de macarrão|Drain the pasta in a colander.|
+|Rolling pin|Rolo de massa|Roll out the dough with a rolling pin.|
+|Can opener|Abridor de latas|Open the can with a can opener.|
+|Measuring cup|Copo medidor|Measure the milk.|
+|Measuring spoon|Colher medidora|Add a teaspoon of sugar.|
 
 ## 3.2 Pots, pans and containers
 
 |Object|Portuguese|Example|
 |---|---|---|
-|Pan|Frigideira (context-dependent)|Heat a pan.|
 |Frying pan|Frigideira|Fry an egg in a frying pan.|
 |Saucepan|Panela pequena|Heat the sauce in a saucepan.|
-|Pot|Panela|Boil water in a pot.|
-|Stockpot|Panela grande|Make soup in a stockpot.|
+|Pot|Panela|Boil the water in a pot.|
+|Stockpot|Panela grande|Prepare soup in a stockpot.|
 |Baking tray|Assadeira|Put the vegetables on a baking tray.|
 |Baking dish|Travessa refratária|Bake the lasagne in a baking dish.|
-|Bowl|Tigela|Mix everything in a bowl.|
-|Measuring cup|Copo medidor|Use a measuring cup.|
-|Measuring spoon|Colher medidora|Add one teaspoon.|
+|Bowl|Tigela|Mix the ingredients in a bowl.|
 |Lid|Tampa|Put the lid on the pot.|
+|Jar|Pote de vidro|Store the sauce in a jar.|
+|Container|Recipiente|Keep the leftovers in a container.|
 
 ## 3.3 Kitchen appliances
 
 |Appliance|Portuguese|Example|
 |---|---|---|
 |Oven|Forno|Preheat the oven.|
-|Microwave|Micro-ondas|Heat it in the microwave.|
+|Microwave|Micro-ondas|Heat the food in the microwave.|
 |Stove|Fogão (US)|Turn on the stove.|
 |Cooker|Fogão (UK)|The cooker is on.|
-|Fridge / Refrigerator|Geladeira|Keep it in the fridge.|
-|Freezer|Congelador|Put it in the freezer.|
+|Fridge|Geladeira|Keep the milk in the fridge.|
+|Freezer|Congelador|Put the meat in the freezer.|
 |Blender|Liquidificador|Blend the ingredients.|
-|Food processor|Processador de alimentos|Chop the vegetables in a food processor.|
-|Air fryer|Fritadeira elétrica sem óleo|Cook the chips in the air fryer.|
+|Food processor|Processador|Chop the vegetables in a food processor.|
+|Air fryer|Fritadeira elétrica|Cook the potatoes in the air fryer.|
 |Kettle|Chaleira elétrica|Boil water in the kettle.|
-|Toaster|Torradeira|Put the bread in the toaster.|
-|Dishwasher|Lava-louças|Load the dishwasher.|
-|Coffee maker|Cafeteira|Make coffee in the coffee maker.|
-|Kitchen scale|Balança de cozinha|Weigh the flour.|
+|Toaster|Torradeira|Toast the bread.|
+|Dishwasher|Lava-louças|Put the dishes in the dishwasher.|
 
-> [!warning] Watch out!  
-> In American English, **stove** usually means the cooking appliance. In British English, **cooker** is common.
-> 
-> Also, a **pan** is not always a frying pan. Use the more specific words when possible.
+# 4. Cooking processes — Gerunds (-ing)
 
-# 4. Ingredients, flavours and textures
+Your teacher also introduced several -ing forms. These are important for describing ongoing actions and cooking processes.
 
-## Ingredients
+## 4.1 Vocabulary
 
-| English       | Portuguese             |
-| ------------- | ---------------------- |
-| Flour         | Farinha                |
-| Sugar         | Açúcar                 |
-| Salt          | Sal                    |
-| Pepper        | Pimenta-do-reino       |
-| Olive oil     | Azeite                 |
-| Butter        | Manteiga               |
-| Garlic        | Alho                   |
-| Onion         | Cebola                 |
-| Garlic clove  | Dente de alho          |
-| Egg yolk      | Gema                   |
-| Egg white     | Clara                  |
-| Dough         | Massa crua             |
-| Batter        | Massa líquida          |
-| Breadcrumbs   | Farinha de rosca       |
-| Broth / Stock | Caldo                  |
-| Gravy         | Molho de carne         |
-| Herbs         | Ervas                  |
-| Spices        | Especiarias / temperos |
-
-## Flavours and textures
-
-|Word|Meaning|Example|
+|Base verb|-ing form|Portuguese|
 |---|---|---|
-|Spicy|Picante|This sauce is really spicy.|
-|Salty|Salgado|The soup is too salty.|
-|Sweet|Doce|This cake is very sweet.|
-|Sour|Azedo|The lemon tastes sour.|
-|Bitter|Amargo|Black coffee can taste bitter.|
-|Savoury|Salgado (não doce)|I prefer savoury snacks.|
-|Crispy|Crocante|The chicken skin is crispy.|
-|Crunchy|Crocante (com textura firme)|These vegetables are crunchy.|
-|Tender|Macio|The meat is tender.|
-|Juicy|Suculento|The steak is juicy.|
-|Soggy|Encharcado / mole|The chips became soggy.|
-|Burnt|Queimado|I burnt the toast.|
-|Raw|Cru|The chicken is still raw.|
-|Undercooked|Malpassado / insuficientemente cozido|The potatoes are undercooked.|
-|Overcooked|Passado demais|The pasta is overcooked.|
+|Cook|Cooking|Cozinhando|
+|Pick|Picking|Colhendo / pegando|
+|Chop|Chopping|Picando|
+|Cut|Cutting|Cortando|
+|Put|Putting|Colocando|
+|Peel|Peeling|Descascando|
+|Pour|Pouring|Despejando|
+|Wash|Washing|Lavando|
+|Grate|Grating|Ralando|
+|Crush|Crushing|Esmagando|
+|Stir|Stirring|Mexendo|
+|Mix|Mixing|Misturando|
+|Beat|Beating|Batendo|
+|Whisk|Whisking|Batendo com batedor|
+|Mash|Mashing|Amassando|
+|Weigh|Weighing|Pesando|
+|Roll out|Rolling out|Abrindo / esticando|
+|Sprinkle|Sprinkling|Polvilhando|
+|Slice|Slicing|Cortando em fatias|
+|Boil|Boiling|Fervendo|
+|Bake|Baking|Assando|
 
-# 5. B2 — Natural expressions and cooking collocations
+## 4.2 Spelling rules
 
-These are expressions that help you sound more fluent.
+|Rule|Example|
+|---|---|
+|Usually add -ing|Wash → Washing|
+|Remove final silent -e|Bake → Baking|
+|Double final consonant|Cut → Cutting|
+|Double final consonant|Put → Putting|
+|Keep the -e in some cases|See → Seeing|
+
+> [!warning] Common spelling mistakes
+> 
+> - ❌ Gratting → ✅ Grating
+>     
+> - ❌ Pealling → ✅ Peeling
+>     
+> - ❌ Weighying → ✅ Weighing
+>     
+> - ❌ Rollouting → ✅ Rolling out
+>     
+> - ❌ Wisking → ✅ Whisking
+>     
+> - ❌ Beating (not "beatting") → ✅ Beating
+>     
+
+## 4.3 How to use cooking gerunds
+
+**Present continuous:**
+
+- I'm chopping some onions.
+    
+- She's peeling the potatoes.
+    
+- We're preparing dinner.
+    
+- He's whisking the eggs.
+    
+
+**As the subject of a sentence:**
+
+- Cooking is one of my favourite hobbies.
+    
+- Chopping vegetables takes time.
+    
+- Baking requires patience.
+    
+- Grilling meat is easier than baking it.
+    
+
+**After enjoy, avoid and finish:**
+
+- I enjoy cooking.
+    
+- Avoid touching the hot pan.
+    
+- I've finished washing the dishes.
+    
+- I don't mind preparing dinner.
+    
+
+# 5. Cooking expressions and collocations (B2)
 
 |Expression|Meaning|Example|
 |---|---|---|
 |Bring to a boil|Levar à fervura|Bring the water to a boil.|
-|Turn down the heat|Diminuir o fogo|Turn down the heat before adding the cream.|
+|Turn down the heat|Diminuir o fogo|Turn down the heat.|
 |Turn up the heat|Aumentar o fogo|Turn up the heat slightly.|
-|Heat something through|Aquecer completamente|Heat the soup through.|
-|Cook over low heat|Cozinhar em fogo baixo|Cook over low heat for 10 minutes.|
-|Cook until golden brown|Cozinhar até dourar|Cook until golden brown.|
-|Let it cool down|Deixar esfriar|Let the cake cool down.|
+|Cook over low heat|Cozinhar em fogo baixo|Cook over low heat.|
+|Golden brown|Dourado|Cook until golden brown.|
 |Set aside|Reservar|Set the onions aside.|
-|Cut into chunks|Cortar em pedaços grandes|Cut the potatoes into chunks.|
-|Add a pinch of salt|Adicionar uma pitada de sal|Add a pinch of salt.|
-|A dash of milk|Um pouquinho de leite|Add a dash of milk.|
-|A handful of spinach|Um punhado de espinafre|Add a handful of spinach.|
-|A splash of water|Um pouco de água|Add a splash of water.|
-|Cook from scratch|Preparar do zero|I usually cook pasta sauce from scratch.|
-|Taste as you go|Provar durante o preparo|Taste as you go and adjust the seasoning.|
-|Whip up a meal|Preparar uma refeição rapidamente|I can whip up something for dinner.|
-|Dig in!|Pode comer!|Everything is ready. Dig in!|
-
-## Phrasal verbs
-
-|Phrasal verb|Meaning|Example|
-|---|---|---|
-|Heat up|Esquentar|Heat up the leftovers.|
-|Warm up|Aquecer|Warm up the soup.|
-|Cut up|Cortar em pedaços|Cut up the chicken.|
-|Chop up|Picar|Chop up the onions.|
-|Mix in|Misturar algo|Mix in the cheese.|
-|Stir in|Incorporar mexendo|Stir in the cream.|
-|Throw away|Jogar fora|Throw away the burnt food.|
+|Cook from scratch|Preparar do zero|I prefer cooking from scratch.|
 |Run out of|Ficar sem|We've run out of olive oil.|
-|Eat up|Comer tudo|Eat up before it gets cold.|
-|Clean up|Limpar / arrumar|I'll clean up the kitchen.|
+|Heat up|Esquentar|Heat up the leftovers.|
+|Whip up|Preparar rapidamente|I'll whip up some dinner.|
+|Taste as you go|Provar durante o preparo|Taste as you go.|
+|A pinch of salt|Uma pitada de sal|Add a pinch of salt.|
+|A handful of|Um punhado de|Add a handful of spinach.|
+|A splash of|Um pouquinho de líquido|Add a splash of milk.|
+|A drizzle of|Um fio de líquido|Add a drizzle of olive oil.|
+|Halfway through|Na metade|Flip the meat halfway through.|
 
-> [!example] Natural conversation  
-> A: What are you making?
-> 
-> B: I'm whipping up some chicken with vegetables.
-> 
-> A: Sounds good! How are you preparing it?
-> 
-> B: I'm chopping up some onions and garlic, then I'll sauté them in olive oil. After that, I'll add the chicken and let everything cook over medium heat.
-> 
-> A: Do you need any help?
-> 
-> B: Could you grab the frying pan and pass me the chopping board?
+# 6. British vs American English
 
-# 6. Real-life situations
+|British English|American English|
+|---|---|
+|Aubergine|Eggplant|
+|Courgette|Zucchini|
+|Coriander|Cilantro (fresh leaves)|
+|Cooker|Stove|
+|Hob|Stovetop|
+|Grill|Broil (oven cooking)|
+|Chips|French fries|
+|Crisps|Chips|
+|Tap|Faucet|
+|Washing-up liquid|Dish soap|
+|Tea towel|Dish towel|
+|Sweets|Candy|
 
-## Situation 1 — Cooking at home
+# 7. Real-life cooking situations
 
-**Friend:** What are you cooking?
+## Situation A — Preparing breakfast
 
-**You:** I'm making some rice, beans and grilled chicken.
+A: What are you making?
 
-**Friend:** How do you season the chicken?
+B: I'm making an omelette.
 
-**You:** I usually marinate it with garlic, lemon juice, salt and black pepper.
+A: What do you need?
 
-**Friend:** How long does it take?
+B: I need two eggs, some cheese, butter and salt.
 
-**You:** Around 20 minutes, depending on how thick the pieces are.
+A: What are you doing now?
 
-## Situation 2 — Cooking in a shared apartment
+B: I'm cracking the eggs into a bowl and whisking them.
 
-**Roommate:** Have you used the oven?
+A: What happens next?
 
-**You:** Yes, I'm roasting some vegetables.
+B: I'll melt some butter in a frying pan, pour the mixture in and cook it until it's ready.
 
-**Roommate:** Could you turn it off when you're done?
+## Situation B — Baking a cake
 
-**You:** Sure. I'll also wash the dishes and clean the countertop.
-
-Useful vocabulary:
-
-- Countertop = bancada da cozinha.
+1. Preheat the oven.
     
-- Sink = pia.
+2. Weigh the flour and sugar.
     
-- Tap (UK) / Faucet (US) = torneira.
+3. Crack the eggs into a bowl.
     
-- Dish rack = escorredor de louça.
+4. Beat the eggs.
     
-- Washing-up liquid (UK) / Dish soap (US) = detergente.
+5. Melt the butter.
     
-- Tea towel (UK) / Dish towel (US) = pano de prato.
+6. Mix all the ingredients together.
+    
+7. Pour the batter into a baking dish.
+    
+8. Bake until golden brown.
+    
+9. Let it cool down.
+    
+10. Spread some icing over the cake.
     
 
-## Situation 3 — Following a recipe
+## Situation C — Brazilian food
 
-**Recipe instructions:**
-
-1. Preheat the oven to 180°C.
-    
-2. Peel and dice the potatoes.
-    
-3. Drizzle them with olive oil.
-    
-4. Season with salt, pepper and rosemary.
-    
-5. Spread them out on a baking tray.
-    
-6. Roast for approximately 30 minutes.
-    
-7. Turn them halfway through cooking.
-    
-8. Remove from the oven and serve.
-    
+Imagine you're explaining how to prepare Brazilian rice and beans.
 
 Useful expressions:
 
-- Preheat = pré-aquecer.
+- Wash the rice.
     
-- Halfway through = na metade.
+- Chop the onion.
     
-- Remove from the oven = retirar do forno.
+- Crush the garlic.
     
-- Approximately = aproximadamente.
+- Heat some oil in a saucepan.
+    
+- Add the garlic and onion.
+    
+- Stir everything together.
+    
+- Add the rice.
+    
+- Pour in the water.
+    
+- Bring it to a boil.
+    
+- Turn down the heat.
+    
+- Let it cook until the water has evaporated.
     
 
-# 7. Common mistakes made by Brazilian Portuguese speakers
+# 8. Common mistakes made by Portuguese speakers
 
-|Incorrect|Correct|Why?|
+|Incorrect|Correct|Explanation|
 |---|---|---|
-|Make a cake in the oven|Bake a cake in the oven|Bake is the natural cooking verb.|
-|Put salt in the chicken|Add salt to the chicken|More natural collocation.|
-|Open the oven|Turn on the oven|Turn on = ligar.|
-|Make a meat|Cook some meat|Meat is generally uncountable.|
-|I am with hunger while cooking|I'm hungry while cooking|Don't translate "estar com fome" literally.|
-|Mix the soup with a spoon|Stir the soup with a spoon|Stir describes the action.|
-|I did a rice|I made some rice|Make is the natural collocation.|
-|I burned the food yesterday (not always wrong)|I burnt the food yesterday (UK)|Both burnt and burned are correct; usage varies.|
+|I will make a rice.|I'll make some rice.|Rice is uncountable.|
+|I will fry a cake.|I'll bake a cake.|Bake is the natural verb.|
+|I will put salt in the meat.|I'll add salt to the meat.|Natural collocation.|
+|I am with hunger.|I'm hungry.|Don't translate literally.|
+|I will open the oven.|I'll turn on the oven.|Turn on = ligar.|
+|I need to cut in small pieces.|I need to cut it into small pieces.|Use cut something into pieces.|
+|The food is very much hot.|The food is very hot.|Avoid unnecessary "much".|
+|I am doing dinner.|I'm making dinner.|Natural collocation.|
 
-> [!important] Make vs Cook  
-> **Make dinner** focuses on preparing the meal.
-> 
-> **Cook dinner** focuses on cooking the food.
-> 
-> Both are completely natural:
-> 
-> - I'm making dinner tonight.
->     
-> - I'm cooking dinner tonight.
->     
+# 9. Active recall exercises
 
-# 8. Grammar — Cooking instructions
+> [!important] Instructions  
+> Hide the vocabulary tables and answer from memory.
 
-Recipes frequently use the imperative.
-
-|Structure|Example|
-|---|---|
-|Verb + object|Chop the onions.|
-|Verb + preposition|Pour the milk into the bowl.|
-|Let + object + verb|Let the sauce simmer.|
-|Until + condition|Cook until golden brown.|
-|For + duration|Boil for 10 minutes.|
-|While + action|Stir while cooking.|
-
-### Passive voice
-
-Useful when explaining how food is prepared.
-
-- The chicken is cooked in olive oil.
+1. What is the difference between chop and slice?
     
-- The vegetables are roasted in the oven.
+2. What is the difference between whisk and beat?
     
-- The dough is mixed with flour and water.
+3. How do you say "esfarelar"?
     
-- The eggs are beaten before being added.
+4. How do you say "sovar a massa"?
     
-
-### More sophisticated descriptions
-
-B1:  
-"I cook chicken with garlic."
-
-B1+:  
-"I fry the chicken with garlic and olive oil."
-
-B2:  
-"I usually pan-fry the chicken with minced garlic and a drizzle of olive oil until it's golden brown and tender."
-
-Notice how the B2 sentence adds detail and natural collocations.
-
-# 9. Active recall — Test your memory
-
-> [!info] Instructions  
-> Close this lesson or cover the previous sections. Try answering without looking.
-
-1. What is the difference between chop and dice?
+5. What does "roll out the dough" mean?
     
-2. What do you use to grate cheese?
+6. What do you use to grate cheese?
     
-3. How do you say "descascar uma batata"?
+7. How do you say "quebrar um ovo"?
     
-4. What's the difference between boil and simmer?
+8. What's the difference between taste and smell?
     
-5. How do you say "escorrer o macarrão"?
+9. How do you say "afiar uma faca"?
     
-6. What does "turn down the heat" mean?
+10. What does "turn down the heat" mean?
     
-7. What is the difference between crispy and soggy?
+11. How do you say "escorrer o macarrão"?
     
-8. How do you say "uma pitada de sal"?
-    
-9. What does "run out of olive oil" mean?
-    
-10. What's the difference between a saucepan and a frying pan?
+12. What is the difference between a pot and a frying pan?
     
 
 # 10. Practical exercises
 
 ## Exercise A — Multiple choice
 
-Choose the correct answer.
-
-1. You want to cut an onion into small cubes. What should you do?
+1. You want to cut an onion into small cubes.
     
-    - A) Slice it.
-        
-    - B) Dice it.
-        
-    - C) Grate it.
-        
-2. You want to cook pasta in boiling water.
+    A) Slice  
+    B) Dice  
+    C) Crush
     
-    - A) Roast it.
-        
-    - B) Grill it.
-        
-    - C) Boil it.
-        
-3. You need to mix eggs quickly with a kitchen tool.
+2. You want to make mashed potatoes.
     
-    - A) Whisk them.
-        
-    - B) Peel them.
-        
-    - C) Drain them.
-        
-4. The soup is too hot and you want to reduce the temperature of the cooking process.
+    A) Mash  
+    B) Grate  
+    C) Slice
     
-    - A) Turn up the heat.
-        
-    - B) Turn down the heat.
-        
-    - C) Heat it through.
-        
-5. You want to remove water from cooked pasta.
+3. You need to mix eggs using a whisk.
     
-    - A) Drain it.
-        
-    - B) Mash it.
-        
-    - C) Marinate it.
-        
+    A) Crush  
+    B) Whisk  
+    C) Drain
+    
+4. You want to remove the skin from a potato.
+    
+    A) Peel  
+    B) Beat  
+    C) Spread
+    
+5. You want to make butter liquid.
+    
+    A) Boil  
+    B) Melt  
+    C) Grill
+    
+6. You want to make a cake in the oven.
+    
+    A) Bake  
+    B) Fry  
+    C) Simmer
+    
 
 ## Exercise B — Fill in the blanks
 
-Use: **peel, simmer, whisk, drizzle, preheat, chop, drain, season, stir, grate**.
+Use these words:
 
-1. ______ the oven to 180°C before baking.
+**chop, peel, whisk, grate, pour, stir, crush, sprinkle, drain, preheat, mash, weigh**
+
+1. ______ the oven to 180°C.
     
-2. ______ the potatoes before boiling them.
+2. ______ the potatoes before cooking them.
     
-3. ______ the onions into small pieces.
+3. ______ the onion into small pieces.
     
 4. ______ the eggs in a bowl.
     
-5. ______ some olive oil over the vegetables.
+5. ______ the milk into the mixture.
     
-6. ______ the cheese before adding it to the pasta.
+6. ______ the sauce slowly.
     
-7. ______ the sauce occasionally.
+7. ______ the garlic before adding it.
     
-8. Let the soup ______ for 15 minutes.
+8. ______ some cheese over the pasta.
     
-9. ______ the pasta after cooking.
+9. ______ the pasta after boiling it.
     
-10. ______ the chicken with salt and pepper.
+10. ______ the potatoes until smooth.
+    
+11. ______ the cheese before adding it.
+    
+12. ______ the flour using a kitchen scale.
     
 
-## Exercise C — Sentence transformation
+## Exercise C — Choose the correct verb
 
-Rewrite these sentences using the expressions in brackets.
-
-1. Reduce the temperature of the stove. (turn down)
+1. You should (slice / grate) the tomatoes.
     
-2. Heat the leftovers. (heat up)
+2. Can you (crush / whisk) the garlic?
     
-3. We don't have any more garlic. (run out of)
+3. We need to (mash / peel) the potatoes before cooking them.
     
-4. Prepare something quickly for dinner. (whip up)
+4. (Taste / Smell) the sauce to check whether it needs more salt.
     
-5. Cut the vegetables into small pieces. (chop up)
+5. (Pour / Cut) the milk into the bowl.
+    
+6. (Beat / Drain) the eggs before adding them.
+    
+7. (Crumble / Boil) the cheese over the salad.
+    
+8. (Roll out / Melt) the dough before baking.
     
 
 ## Exercise D — Translate into natural English
 
-Avoid translating word by word.
+1. Vou descascar as batatas.
+    
+2. Pique a cebola em pedaços pequenos.
+    
+3. Bata os ovos usando um batedor.
+    
+4. Derreta a manteiga na frigideira.
+    
+5. Coloque um pouco de azeite na panela.
+    
+6. Deixe a água ferver.
+    
+7. Abaixe o fogo e mexa o molho.
+    
+8. Rale o queijo por cima da massa.
+    
+9. Esfarele o queijo sobre a salada.
+    
+10. Abra a massa usando um rolo.
+    
+11. Prove a comida antes de servir.
+    
+12. O cheiro está maravilhoso!
+    
 
-1. Vou picar a cebola e o alho.
-    
-2. Coloque um pouco de azeite na frigideira.
-    
-3. Deixe a água ferver antes de colocar o macarrão.
-    
-4. Abaixe o fogo e mexa o molho.
-    
-5. Preciso descascar as batatas antes de assá-las.
-    
-6. O frango está queimado por fora, mas cru por dentro.
-    
-7. Acabou o azeite, precisamos comprar mais.
-    
-8. Vou preparar alguma coisa rápida para o jantar.
-    
+## Exercise E — Sentence transformation
 
-## Exercise E — Correct the mistakes
+Rewrite using the expression in brackets.
 
-Find and correct the mistakes.
-
-1. I will fry a cake in the oven.
+1. Reduce the temperature. (turn down)
     
-2. Can you cut the onion in small cubes?
+2. Heat the leftovers. (heat up)
     
-3. I need to put out the stove.
+3. We don't have any more olive oil. (run out of)
     
-4. The pasta is too much cooked.
+4. Prepare something quickly. (whip up)
     
-5. I am making a chicken for lunch.
+5. Mix the cheese into the sauce. (stir in)
     
-6. Add a little of salt.
-    
-7. I don't have more olive oil.
+6. Cut the vegetables into pieces. (chop up)
     
 
 # 11. Speaking challenges
 
 > [!warning] Speaking rule  
-> Don't give short answers. Aim for 30–60 seconds per question. Explain your choices and use at least five cooking-related expressions from this lesson.
+> Give developed answers. Aim for 30–60 seconds for each question.
 
-### Challenge 1 — Your favourite meal
+## Challenge 1 — Describe your cooking routine
 
-Describe how you prepare your favourite meal.
+Explain what you normally cook for breakfast, lunch and dinner.
 
-Include:
+Use at least 8 cooking verbs.
 
-- Ingredients.
-    
-- Kitchen equipment.
-    
-- Cooking techniques.
-    
-- Preparation steps.
-    
-- Seasoning.
-    
+## Challenge 2 — Teach a recipe
 
-### Challenge 2 — Cooking with a foreign roommate
+Explain how to prepare Brazilian rice and beans to a foreign friend.
 
-Imagine you're cooking dinner with a foreign roommate.
+Use:
 
-Explain:
-
-- What you're preparing.
+- Chop
     
-- Which ingredients you need.
+- Crush
     
-- Which utensils you need.
+- Pour
     
-- What your roommate should do to help.
+- Stir
+    
+- Boil
+    
+- Season
+    
+- Cook
     
 
-### Challenge 3 — Something went wrong!
+## Challenge 3 — Something went wrong!
 
-You were preparing dinner, but:
+Imagine that:
 
 - You burnt the chicken.
     
@@ -693,43 +688,26 @@ You were preparing dinner, but:
     
 - You ran out of olive oil.
     
-
-Explain what happened and how you're going to fix it.
-
-### Challenge 4 — Teach someone a recipe
-
-Imagine you're teaching a foreign friend how to prepare Brazilian food.
-
-Choose one:
-
-- Brazilian rice and beans.
-    
-- Brigadeiro.
-    
-- Pão de queijo.
-    
-- Feijoada.
-    
-- Brazilian barbecue.
+- You accidentally dropped an egg.
     
 
-Explain the entire preparation process in English.
+Explain what happened and how you would fix it.
 
-### Challenge 5 — Spontaneous conversation
+## Challenge 4 — Spontaneous conversation
 
-Answer these questions naturally:
-
-1. Are you good at cooking? Why?
+1. Do you enjoy cooking? Why?
     
 2. What's the most complicated dish you've ever prepared?
     
-3. Do you prefer frying, grilling or baking food?
+3. Which kitchen utensil do you use the most?
     
-4. What's an ingredient you always keep in your kitchen?
+4. Do you prefer baking, frying or grilling?
     
-5. Have you ever ruined a meal? What happened?
+5. What's your favourite Brazilian dish?
     
-6. If you had to cook for five foreigners, what Brazilian dish would you prepare?
+6. Have you ever burnt something while cooking?
+    
+7. What would you cook for a foreign friend?
     
 
 # 12. Answer key
@@ -738,13 +716,15 @@ Answer these questions naturally:
 
 1. B — Dice.
     
-2. C — Boil.
+2. A — Mash.
     
-3. A — Whisk.
+3. B — Whisk.
     
-4. B — Turn down the heat.
+4. A — Peel.
     
-5. A — Drain.
+5. B — Melt.
+    
+6. A — Bake.
     
 
 </details>
@@ -759,178 +739,229 @@ Answer these questions naturally:
     
 4. Whisk.
     
-5. Drizzle.
+5. Pour.
     
-6. Grate.
+6. Stir.
     
-7. Stir.
+7. Crush.
     
-8. Simmer.
+8. Sprinkle.
     
 9. Drain.
     
-10. Season.
+10. Mash.
+    
+11. Grate.
+    
+12. Weigh.
     
 
 </details>
 
-<details> <summary>Exercise C — Sentence transformation</summary>
+<details> <summary>Exercise C — Correct verbs</summary>
 
-1. Turn down the heat.
+1. Slice.
     
-2. Heat up the leftovers.
+2. Crush.
     
-3. We've run out of garlic.
+3. Peel.
     
-4. Whip up something for dinner.
+4. Taste.
     
-5. Chop up the vegetables.
+5. Pour.
+    
+6. Beat.
+    
+7. Crumble.
+    
+8. Roll out.
     
 
 </details>
 
 <details> <summary>Exercise D — Translation</summary>
 
-1. I'm going to chop the onion and garlic.
+1. I'm going to peel the potatoes.
     
-2. Pour some olive oil into the frying pan.
+2. Chop the onion into small pieces.
     
-3. Bring the water to a boil before adding the pasta.
+3. Whisk the eggs using a whisk.
     
-4. Turn down the heat and stir the sauce.
+4. Melt the butter in the frying pan.
     
-5. I need to peel the potatoes before roasting them.
+5. Pour some olive oil into the pot.
     
-6. The chicken is burnt on the outside but raw on the inside.
+6. Let the water boil.
     
-7. We've run out of olive oil. We need to buy some more.
+7. Turn down the heat and stir the sauce.
     
-8. I'm going to whip up something quick for dinner.
+8. Grate some cheese over the pasta.
+    
+9. Crumble the cheese over the salad.
+    
+10. Roll out the dough using a rolling pin.
+    
+11. Taste the food before serving.
+    
+12. It smells wonderful!
     
 
 </details>
 
-<details> <summary>Exercise E — Error correction</summary>
+<details> <summary>Exercise E — Sentence transformation</summary>
 
-1. I will bake a cake in the oven.
+1. Turn down the heat.
     
-2. Can you dice the onion?
+2. Heat up the leftovers.
     
-3. Can you turn off the stove?
+3. We've run out of olive oil.
     
-4. The pasta is overcooked.
+4. Whip up something quickly.
     
-5. I'm cooking some chicken for lunch.
+5. Stir the cheese into the sauce.
     
-6. Add a little salt.
-    
-7. I've run out of olive oil.
+6. Chop up the vegetables.
     
 
 </details>
 
 # 13. Personal progress tracker
 
-## Vocabulary mastery
+## Cooking verbs
 
-- I can recognise the word.
+- Pick
     
-- I understand it in context.
+- Cook
     
-- I can use it in a sentence.
+- Taste
     
-- I can use it spontaneously in conversation.
-    
-
-## Cooking actions
-
 - Chop
-    
-- Slice
-    
-- Dice
-    
-- Mince
     
 - Peel
     
-- Grate
+- Pour
     
-- Whisk
+- Bite
     
 - Stir
     
+- Smell
+    
+- Cut
+    
+- Bake
+    
+- Wash
+    
+- Crush
+    
+- Grate
+    
+- Bear
+    
+- Crack
+    
+- Spread
+    
+- Slice
+    
 - Boil
     
-- Simmer
+- Crumble
     
-- Fry
+- Toast
     
-- Roast
+- Choose
     
 - Grill
     
-- Drain
+- Put
     
-- Season
+- Sharpen
     
-
-## Kitchen objects
-
-- Cutting board
+- Melt
     
-- Frying pan
+- Mix
     
-- Saucepan
-    
-- Spatula
+- Sprinkle
     
 - Whisk
     
-- Ladle
+- Mash
     
-- Tongs
+- Weigh
     
-- Colander
+- Beat
     
-- Grater
+- Roll out
     
-- Baking tray
+- Drain
     
-
-## Natural expressions
-
-- Bring to a boil
-    
-- Turn down the heat
-    
-- Run out of
-    
-- Heat up
-    
-- Set aside
-    
-- Cook from scratch
-    
-- Taste as you go
-    
-- Whip up a meal
+- Knead
     
 
-# 14. Spaced repetition schedule
+## Gerunds
 
-|Review|What to do|
-|---|---|
-|Day 1|Review the verbs and objects without looking.|
-|Day 2|Describe a recipe using 10 new words.|
-|Day 3|Complete the exercises again from memory.|
-|Day 7|Record a 2-minute explanation of a meal.|
-|Day 14|Write a complete recipe in English.|
-|Day 30|Have a 5-minute conversation about cooking without notes.|
+- Picking
+    
+- Cooking
+    
+- Chopping
+    
+- Peeling
+    
+- Pouring
+    
+- Stirring
+    
+- Washing
+    
+- Weighing
+    
+- Beating
+    
+- Grating
+    
+- Mashing
+    
+- Whisking
+    
+- Cutting
+    
+- Baking
+    
+- Boiling
+    
+- Rolling out
+    
+
+## Review schedule
+
+|Day|Activity|Completed|
+|---|---|---|
+|Day 1|Review 15 cooking verbs|[ ]|
+|Day 2|Recall vocabulary without looking|[ ]|
+|Day 3|Complete exercises A, B and C|[ ]|
+|Day 7|Explain a Brazilian recipe in English|[ ]|
+|Day 14|Record a 3-minute cooking explanation|[ ]|
+|Day 30|Complete a spontaneous cooking conversation|[ ]|
 
 > [!success] Final objective  
-> Don't aim to memorise every word today.
+> Don't just memorise translations.
 > 
-> Aim to use 10–15 expressions naturally, then gradually expand your vocabulary through repeated exposure and active production.
+> Learn to say:
 > 
-> **Understanding is the first step. Spontaneous use is mastery.**
+> - I'm chopping up some vegetables.
+>     
+> - Could you pass me the whisk?
+>     
+> - The butter is starting to melt.
+>     
+> - Let the sauce simmer for a few minutes.
+>     
+> - I need to grate some cheese.
+>     
+> - The chicken smells delicious.
+>     
+> 
+> **Your goal is to think in English while performing everyday activities.**
