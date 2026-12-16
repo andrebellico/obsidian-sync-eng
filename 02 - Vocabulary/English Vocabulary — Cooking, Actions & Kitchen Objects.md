@@ -263,26 +263,26 @@ These verbs make your descriptions much more precise.
 
 ## Ingredients
 
-|English|Portuguese|
-|---|---|
-|Flour|Farinha|
-|Sugar|Açúcar|
-|Salt|Sal|
-|Pepper|Pimenta-do-reino|
-|Olive oil|Azeite|
-|Butter|Manteiga|
-|Garlic|Alho|
-|Onion|Cebola|
-|Garlic clove|Dente de alho|
-|Egg yolk|Gema|
-|Egg white|Clara|
-|Dough|Massa crua|
-|Batter|Massa líquida|
-|Breadcrumbs|Farinha de rosca|
-|Broth / Stock|Caldo|
-|Gravy|Molho de carne|
-|Herbs|Ervas|
-|Spices|Especiarias / temperos|
+| English       | Portuguese             |
+| ------------- | ---------------------- |
+| Flour         | Farinha                |
+| Sugar         | Açúcar                 |
+| Salt          | Sal                    |
+| Pepper        | Pimenta-do-reino       |
+| Olive oil     | Azeite                 |
+| Butter        | Manteiga               |
+| Garlic        | Alho                   |
+| Onion         | Cebola                 |
+| Garlic clove  | Dente de alho          |
+| Egg yolk      | Gema                   |
+| Egg white     | Clara                  |
+| Dough         | Massa crua             |
+| Batter        | Massa líquida          |
+| Breadcrumbs   | Farinha de rosca       |
+| Broth / Stock | Caldo                  |
+| Gravy         | Molho de carne         |
+| Herbs         | Ervas                  |
+| Spices        | Especiarias / temperos |
 
 ## Flavours and textures
 
