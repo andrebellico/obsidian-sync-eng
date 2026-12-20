@@ -224,7 +224,7 @@ This is a **very important** distinction.
 
 ## **Tell**
 
-**tell + person** - 
+**tell + person - alguém conta alguma coisa para outra pessoa. Aqui você destaca que ela contou isso para você.**
 
 > She **told me** the truth.  
 > He **told her** the story.  
@@ -243,7 +243,7 @@ This is a **very important** distinction.
 
 Usually:
 
-> **say + something** - Aqui você apenas informa o que ela disse. Não especifica para quem ela falou.
+> **say + something - Aqui você apenas informa o que ela disse. Não especifica para quem ela falou. as palavras que saíram da boca**
 
 > She **said** something.  
 > He **said** hello.
@@ -281,28 +281,6 @@ When mentioning the person, use **to**:
 |**say**|say + something|She **said** hello.|
 |**say**|say + something + to + person|She **said hello to me**.|
 |**speak**|speak + to + person|She **spoke to me**.|
-
-### 🚨 Exam trick
-
-If you see:
-
-> He ___ me the truth.
-
-Answer: **told**
-
-If you see:
-
-> He ___ hello to me.
-
-Answer: **said**
-
-If you see:
-
-> He ___ to me.
-
-Answer: **spoke**
-
----
 
 # 7. ⭐ Such vs. So
 
