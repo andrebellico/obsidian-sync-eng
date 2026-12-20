@@ -116,7 +116,7 @@ These auxiliary verbs are extremely important.
 
 > He **does** his chores every day.  
 > She **does** her homework.
-
+ 
 ### Past
 
 **Everyone → DID**
