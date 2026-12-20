@@ -381,24 +381,23 @@ Structure:
 
 > [!important] Memorize these
 
-|Topic|Rule|Example|
-|---|---|---|
-|**too fast**|excessive → problem|You're driving **too fast**.|
-|**so fast**|high degree/intensity|You run **so fast**!|
-|**few**|countable plural|**few books**|
-|**much**|uncountable|**much money**|
-|**do**|I/you/we/they|They **do** it.|
-|**does**|he/she/it|She **does** it.|
-|**did**|past → everyone|She **did** it.|
-|**some**|positive / polite requests|Can I have **some** water?|
-|**any**|negative / normal questions|Do you have **any** water?|
-|**tell**|tell + person|He **told me**.|
-|**say**|say + something|He **said hello**.|
-|**say to**|person with say|He **said hello to me**.|
-|**speak to**|speak + person|He **spoke to me**.|
-|**so**|+ adjective/adverb|**so boring**|
-|**such**|+ noun|**such a boring movie**|
-|**so...that**|adjective + result|**so boring that**...|
-|**such...that**|noun + result|**such a boring movie that**...|
-|**Neither do I**|agree with present negative|I don't → Neither **do** I|
-|**Neither did I**|agree with past negative|I didn't → Neither **did** I|
+| Topic             | Rule                        | Example                         |
+| ----------------- | --------------------------- | ------------------------------- |
+| **too fast**      | excessive → problem         | You're driving **too fast**.    |
+| **so fast**       | high degree/intensity       | You run **so fast**!            |
+| **few**           | countable plural            | **few books**                   |
+| **much**          | uncountable                 | **much money**                  |
+| **do**            | I/you/we/they               | They **do** it.                 |
+| **does**          | he/she/it                   | She **does** it.                |
+| **did**           | past → everyone             | She **did** it.                 |
+| **some**          | positive / polite requests  | Can I have **some** water?      |
+| **any**           | negative / normal questions | Do you have **any** water?      |
+| **tell**          | tell + person               | He **told me**.                 |
+| **say**           | say + something             | He **said hello**.              |
+| **say to**        | person with say             | He **said hello to me**.        |
+| **speak to**      | speak + person              | He **spoke to me**.             |
+| **so**            | + adjective/adverb          | **so boring**                   |
+| **such**          | + noun                      | **such a boring movie**         |
+| **so...that**     | adjective + result          | **so boring that**...           |
+| **such...that**   | noun + result               | **such a boring movie that**... |
+
