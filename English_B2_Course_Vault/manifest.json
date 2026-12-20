@@ -1,0 +1,16 @@
+{
+  "vault": "English_B2_Course_Vault",
+  "main_divisions": [
+    "01 - Grammar",
+    "02 - Vocabulary",
+    "03 - Communication",
+    "04 - Review",
+    "99 - Archive"
+  ],
+  "active_markdown_notes": 57,
+  "original_zip_entries_preserved_byte_for_byte": 32,
+  "github_snapshot_commit": "2a512e2b0f519ba6402a8361b2c1ff30d395fc28",
+  "github_snapshot_markdown_files_indexed": 43,
+  "present_perfect_separate_duplicate_note": false,
+  "broken_wikilinks": []
+}
