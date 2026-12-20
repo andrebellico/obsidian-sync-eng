@@ -340,15 +340,6 @@ This is probably the structure from your example:
 
 > **"It was ___ boring that I almost fell asleep."**
 
-The correct answer is:
-
-### ✅ **SO**
-
-> It was **so boring that** I almost fell asleep.
-
-Why?
-
-Because **boring** is an **adjective**.
 
 ### Structure
 
