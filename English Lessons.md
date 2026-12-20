@@ -224,7 +224,7 @@ This is a **very important** distinction.
 
 ## **Tell**
 
-**tell + person**
+**tell + person** - 
 
 > She **told me** the truth.  
 > He **told her** the story.  
@@ -243,7 +243,7 @@ This is a **very important** distinction.
 
 Usually:
 
-> **say + something**
+> **say + something** - Aqui você apenas informa o que ela disse. Não especifica para quem ela falou.
 
 > She **said** something.  
 > He **said** hello.
